@@ -19,7 +19,23 @@ The production repository remains private. The public
 [testforge-platform-demo](https://github.com/vorynixlabs/testforge-platform-demo)
 contains independently written, sanitized examples with tests and CI.
 
-## Featured public project
+## Featured public projects
+
+### Compose Startup Check
+
+Compose Startup Check verifies that a required Docker Compose service is running
+and healthy before downstream tests start. The Python CLI reads a Compose status
+snapshot and includes an isolated PostgreSQL example and automated tests.
+
+[Run the Compose Startup Check demo](https://github.com/vorynixlabs/testforge-platform-demo/tree/main/examples/compose-startup-check)
+
+### SQLite Commit Check
+
+SQLite Commit Check verifies that committed test results survive reconnecting
+and that a later rollback leaves them intact. It runs with Python and a disposable
+database populated with synthetic data.
+
+[Run the SQLite Commit Check demo](https://github.com/vorynixlabs/testforge-platform-demo/tree/main/examples/sqlite-commit-check)
 
 ### Query Plan Guard
 
